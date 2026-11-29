@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "id": "20261123-161340-72d4926d",
+  "id": "20261129-235110-0f6d9845",
   "version": "0.0.8",
-  "commit": "72d4926de6a3f15245e2d6eaa02d61b29ef34f4d",
+  "commit": "0f6d98457ca66c2d204c15ecbb04f199b4cdf562",
   "branch": "feat/mounts",
-  "subject": "Mount and pet effect styles: the 36 RS3 aura / weapon looks over the whole body, steady and sized right",
+  "subject": "Login: raise the client build to 38, so an old client is told to update instead of losing its connection",
   "dirty": false,
   "dirtyFiles": [],
-  "builtAt": "2026-11-23T15:13:40.223Z",
+  "builtAt": "2026-11-29T22:51:10.028Z",
   "builtWith": "stageClientRelease, Java 24.0.2",
   "features": [
     "cache-pipeline-phase1"
   ],
   "checks": [
-    "OK Java 11.0.30 with the release's clientJvm9Arguments: OK: 3715/3715 game classes load; 31987 class and 4435 member references resolve; rs3-subset pack (content set 'rs3-subset'): 40 groups read (bzip2 11, gzip 24, lzma 4, plain 1), 3 models + 3 framemaps decoded; OSRS keyframes: 4/4 decoded from an osrs-anims pack",
-    "OK Java 17.0.18 with the release's clientJvm17(Windows)Arguments: OK: 3715/3715 game classes load; 31987 class and 4435 member references resolve; rs3-subset pack (content set 'rs3-subset'): 40 groups read (bzip2 11, gzip 24, lzma 4, plain 1), 3 models + 3 framemaps decoded; OSRS keyframes: 4/4 decoded from an osrs-anims pack"
+    "OK Java 11.0.30 with the release's clientJvm9Arguments: OK: 3734/3734 game classes load; 32213 class and 4445 member references resolve; rs3-subset pack (content set 'rs3-subset'): 40 groups read (bzip2 11, gzip 24, lzma 4, plain 1), 3 models + 3 framemaps decoded; OSRS keyframes: 4/4 decoded from an osrs-anims pack",
+    "OK Java 17.0.18 with the release's clientJvm17(Windows)Arguments: OK: 3734/3734 game classes load; 32213 class and 4445 member references resolve; rs3-subset pack (content set 'rs3-subset'): 40 groups read (bzip2 11, gzip 24, lzma 4, plain 1), 3 models + 3 framemaps decoded; OSRS keyframes: 4/4 decoded from an osrs-anims pack"
   ],
   "excluded": [
     "commons-lang3-3.0.jar: other version of commons-lang3-3.14.0.jar (Gradle resolves org.apache.commons:commons-lang3:3.14.0; one version per library)",
@@ -29,9 +29,9 @@
   "jars": [
     {
       "name": "game-0.0.8.jar",
-      "size": 53426010,
-      "sha256": "1e801adfbd726a98f7d96cb4e2c01f61dc4bb5a4c1798d893b4f57935181eea2",
-      "sha1": "5f147ce4760df54874d07eaeb1adf020e530c018",
+      "size": 64135735,
+      "sha256": "d784f4caaa1af131c8a075589edba6f459ab0bc17f6a86f69b0131cb1271a944",
+      "sha1": "96d32c4680d07c6b6dd88335682d1ec9a4459db0",
       "source": "client"
     },
     {
@@ -506,7 +506,7 @@
       "maven": "antlr:antlr:2.7.7"
     }
   ],
-  "publishedAt": "2026-11-23T15:13:55.221268700Z",
+  "publishedAt": "2026-11-29T22:52:33.355055700Z",
   "publishedBy": "Eldritch Admin",
   "template": {
     "clientJvm17Arguments": [
@@ -700,7 +700,7 @@
       "--add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED"
     ]
   },
-  "templateFrom": "bootstrap.template.json @ 72d4926d",
+  "templateFrom": "bootstrap.template.json @ 0f6d9845",
   "templateSha256": "d2a7de6c1a23c939af43dcf439b8248b1eb5952aa1dbcfaafd766868bff2ed8e",
   "argumentChecks": [
     "OK clientJvm9Arguments: Java 11.0.30 starts with it",
