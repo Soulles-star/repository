@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "id": "20261130-221752-fa3f77b3",
+  "id": "20261130-222357-fa3f77b3",
   "version": "0.0.8",
   "commit": "fa3f77b357dbba3fe1012c5e18a52cf6faaa857b",
   "branch": "feat/mounts",
   "subject": "Fix the staff login freeze: custom textures never take the float path; a frame that throws can't pile entities up or flood the log",
   "dirty": false,
   "dirtyFiles": [],
-  "builtAt": "2026-11-30T21:17:52.397Z",
+  "builtAt": "2026-11-30T21:23:57.220Z",
   "builtWith": "stageClientRelease, Java 24.0.2",
   "features": [
     "cache-pipeline-phase1"
@@ -506,7 +506,7 @@
       "maven": "antlr:antlr:2.7.7"
     }
   ],
-  "publishedAt": "2026-11-30T21:18:02.616363Z",
+  "publishedAt": "2026-11-30T21:24:04.484715400Z",
   "publishedBy": "Eldritch Admin",
   "template": {
     "clientJvm17Arguments": [
