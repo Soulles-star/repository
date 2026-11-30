@@ -691,11 +691,31 @@
     {
       "os": "windows",
       "arch": "amd64",
-      "name": "Eldritch launcher 1.2.1",
-      "version": "1.2.1",
-      "url": "https://raw.githubusercontent.com/Soulles-star/repository/master/client/live/EldritchSetup-1.2.1.exe",
-      "hash": "9ba29e2cfbfc1601a2af77549961ec2b46295f5c54d275655f4e14d14e1b500e",
-      "size": 44259483,
+      "name": "Eldritch launcher 1.2.2",
+      "version": "1.2.2",
+      "url": "https://raw.githubusercontent.com/Soulles-star/repository/master/client/launcher/EldritchSetup-1.2.2.exe",
+      "hash": "5d661b063519060e992c4c638f38251d6410635b15c2a1d5412dfb6a326e18ef",
+      "size": 33165206,
+      "rollout": 0
+    },
+    {
+      "os": "windows",
+      "arch": "x86",
+      "name": "Eldritch launcher 1.2.2",
+      "version": "1.2.2",
+      "url": "https://raw.githubusercontent.com/Soulles-star/repository/master/client/launcher/EldritchSetup32-1.2.2.exe",
+      "hash": "ddcc7991da2a1c3ac1d91b64655365a9a3fa4fa06f2e1152b7e110fb28a24fa4",
+      "size": 28986064,
+      "rollout": 0
+    },
+    {
+      "os": "windows",
+      "arch": "aarch64",
+      "name": "Eldritch launcher 1.2.2",
+      "version": "1.2.2",
+      "url": "https://raw.githubusercontent.com/Soulles-star/repository/master/client/launcher/EldritchSetupAArch64-1.2.2.exe",
+      "hash": "e63a884760e1b851b37962c40cae850f79634a4af607902d6dc5f04a0a08fcf1",
+      "size": 47415365,
       "rollout": 0
     }
   ],
