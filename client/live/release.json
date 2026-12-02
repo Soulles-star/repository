@@ -1,20 +1,20 @@
 {
   "format": 1,
-  "id": "20261130-223222-fa3f77b3",
+  "id": "20261202-040955-e03e1b89",
   "version": "0.0.8",
-  "commit": "fa3f77b357dbba3fe1012c5e18a52cf6faaa857b",
+  "commit": "e03e1b89cbeb66da5ab7c3ac515cd6e3296276d8",
   "branch": "feat/mounts",
-  "subject": "Fix the staff login freeze: custom textures never take the float path; a frame that throws can't pile entities up or flood the log",
+  "subject": "Merge branch 'feat/mounts' into int5/cli",
   "dirty": false,
   "dirtyFiles": [],
-  "builtAt": "2026-11-30T21:32:22.123Z",
+  "builtAt": "2026-12-02T03:09:55.565Z",
   "builtWith": "stageClientRelease, Java 24.0.2",
   "features": [
     "cache-pipeline-phase1"
   ],
   "checks": [
-    "OK Java 11.0.30 with the release's clientJvm9Arguments: OK: 3744/3744 game classes load; 32305 class and 4446 member references resolve; rs3-subset pack (content set 'rs3-subset'): 40 groups read (bzip2 11, gzip 24, lzma 4, plain 1), 3 models + 3 framemaps decoded; OSRS keyframes: 4/4 decoded from an osrs-anims pack",
-    "OK Java 17.0.18 with the release's clientJvm17(Windows)Arguments: OK: 3744/3744 game classes load; 32305 class and 4446 member references resolve; rs3-subset pack (content set 'rs3-subset'): 40 groups read (bzip2 11, gzip 24, lzma 4, plain 1), 3 models + 3 framemaps decoded; OSRS keyframes: 4/4 decoded from an osrs-anims pack"
+    "OK Java 11.0.30 with the release's clientJvm9Arguments: OK: 3743/3743 game classes load; 32316 class and 4442 member references resolve; rs3-subset pack (content set 'rs3-subset'): 40 groups read (bzip2 11, gzip 24, lzma 4, plain 1), 3 models + 3 framemaps decoded; OSRS keyframes: 4/4 decoded from an osrs-anims pack",
+    "OK Java 17.0.18 with the release's clientJvm17(Windows)Arguments: OK: 3743/3743 game classes load; 32316 class and 4442 member references resolve; rs3-subset pack (content set 'rs3-subset'): 40 groups read (bzip2 11, gzip 24, lzma 4, plain 1), 3 models + 3 framemaps decoded; OSRS keyframes: 4/4 decoded from an osrs-anims pack"
   ],
   "excluded": [
     "commons-lang3-3.0.jar: other version of commons-lang3-3.14.0.jar (Gradle resolves org.apache.commons:commons-lang3:3.14.0; one version per library)",
@@ -29,9 +29,9 @@
   "jars": [
     {
       "name": "game-0.0.8.jar",
-      "size": 64261875,
-      "sha256": "98a8a7fe8d390c21ef94fb7e30d6a8ea563e0a1f3119c0abb6e479cb80f362c3",
-      "sha1": "b8ebf6ac10da053187643805f1eb511027a72471",
+      "size": 64820881,
+      "sha256": "9bb7f84389f15b92c57d0bda34a9da59436aa590e21adea8a4564bc11eabef04",
+      "sha1": "860e5a2247c48efd2a1de3b3ad5d2b6ae94181ce",
       "source": "client"
     },
     {
@@ -506,7 +506,7 @@
       "maven": "antlr:antlr:2.7.7"
     }
   ],
-  "publishedAt": "2026-11-30T21:32:32.363849Z",
+  "publishedAt": "2026-12-02T03:10:04.325556300Z",
   "publishedBy": "Eldritch Admin",
   "template": {
     "clientJvm17Arguments": [
@@ -700,7 +700,7 @@
       "--add-opens=java.desktop/javax.swing.plaf.basic=ALL-UNNAMED"
     ]
   },
-  "templateFrom": "bootstrap.template.json @ fa3f77b3",
+  "templateFrom": "bootstrap.template.json @ e03e1b89",
   "templateSha256": "d2a7de6c1a23c939af43dcf439b8248b1eb5952aa1dbcfaafd766868bff2ed8e",
   "argumentChecks": [
     "OK clientJvm9Arguments: Java 11.0.30 starts with it",
